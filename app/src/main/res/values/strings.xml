@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Pizza Order</string>
+    <string name="pizza_order_customizer">Pizza Order Customizer</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="choose_size">Choose Size:</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="choose_toppings">Choose Toppings:</string>
+    <string name="extra_cheese">Extra Cheese</string>
+    <string name="olives">Olives</string>
+    <string name="bell_peppers">Bell Peppers</string>
+    <string name="mushrooms">Mushrooms</string>
+    <string name="quantity">Quantity:</string>
+    <string name="enter_quantity">Enter quantity</string>
+    <string name="place_order">Place Order</string>
+</resources>

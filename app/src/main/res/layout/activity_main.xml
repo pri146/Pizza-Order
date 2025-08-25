@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="ExtraText">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp"
+                android:text="pizza order customizer"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="173dp"
+                android:gravity="center"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:src="@mipmap/pizzaimg" />
+
+
+            <EditText
+                android:id="@+id/editName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="enter your name"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="choose size"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/sizeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/radioSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="small" />
+
+                <RadioButton
+                    android:id="@+id/radioMedium"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="medium" />
+
+                <RadioButton
+                    android:id="@+id/radioLarge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="large" />
+
+            </RadioGroup>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="choose toppings"
+                android:textStyle="bold" />
+
+            <CheckBox
+                android:id="@+id/checkCheese"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="extra_cheese" />
+
+            <CheckBox
+                android:id="@+id/checkOlives"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="olives" />
+
+            <CheckBox
+                android:id="@+id/checkPeppers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="bell_peppers" />
+
+            <CheckBox
+                android:id="@+id/checkMushrooms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="mushrooms" />
+
+            <CheckBox
+                android:id="@+id/checkCorn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="corn" />
+
+            <CheckBox
+                android:id="@+id/checkOnions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="onions" />
+
+            <CheckBox
+                android:id="@+id/checkPepperoni"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="pepperoni" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="quantity"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="phone"
+                android:hint="enter_quantity"
+                android:inputType="number" />
+
+            <Button
+                android:id="@+id/buttonOrder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="place_order" />
+
+
+            <TextView
+                android:id="@+id/textSummary"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textColor="#000"
+                android:textSize="14sp" />
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+
